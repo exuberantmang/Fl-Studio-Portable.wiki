@@ -1,7 +1,7 @@
 Navegación Rápida
 [Página Principal](https://github.com/exuberantmang/Fl-Studio-Portable/wiki/_new?wiki%5Bname%5D=_Sidebar#)
 [Descargas](https://github.com/exuberantmang/Fl-Studio-Portable/wiki/_new?wiki%5Bname%5D=_Sidebar#)
-[Instrucciones de Uso](https://github.com/exuberantmang/Fl-Studio-Portable/wiki/_new?wiki%5Bname%5D=_Sidebar#)
+[Instrucciones de Uso](https://github.com/exuberantmang/Fl-Studio-Portable/blob/main/README.md)
 [Créditos](https://github.com/exuberantmang/Fl-Studio-Portable/wiki/_new?wiki%5Bname%5D=_Sidebar#)
 [Licencia](https://github.com/exuberantmang/Fl-Studio-Portable/wiki/_new?wiki%5Bname%5D=_Sidebar#)
 [Problemas y Soporte](https://github.com/exuberantmang/Fl-Studio-Portable/wiki/_new?wiki%5Bname%5D=_Sidebar#)
